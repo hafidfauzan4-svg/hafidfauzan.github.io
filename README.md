@@ -2,6 +2,7 @@
 
 ### Education 
 Politeknik Perkapalan Negeri Surabaya (PPNS) 2025-Sekarang
+
 MAN Kota Surabaya 2022-2025
 
 ### Pengalaman 
