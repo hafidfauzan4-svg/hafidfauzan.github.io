@@ -1,9 +1,9 @@
 #   Mahasiswa Aktif dari Politeknik Perkapalan Negeri Surabaya Program Studi  Teknik Pengolahan Limbah 
 
 ### Education 
-Politeknik Perkapalan Negeri Surabaya (PPNS) 2025-Sekarang
+- Politeknik Perkapalan Negeri Surabaya (PPNS) 2025-Sekarang
 
-MAN Kota Surabaya 2022-2025
+- MAN Kota Surabaya 2022-2025
 
 ### Pengalaman 
 Ketua ekstrakurikuler basket & Volunteer aksi sosial
